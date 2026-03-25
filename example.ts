@@ -35,4 +35,5 @@ let user1 = new User('Mufid','Mohd',25)
 let user2 = new Admin('Mufid','Mohd',25,'Administator')
 
 console.log(user1.age)
+console.log("hii hello")
 console.log(user2.getInfo())
